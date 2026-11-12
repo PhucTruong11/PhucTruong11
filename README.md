@@ -24,7 +24,7 @@
 name: Phuc Truong
 role: Student | Aspiring Data Engineer
 currently_learning:
-  - "Python for Data Engineering (ETL scripting, API integration)"
+  - "Python for Data Engineering (ETL & ELT scripting, API integration)"
   - "SQL & PostgreSQL (Query optimization, Architecture internals)"
   - "Docker(Containerization)"
   - "Git & GitHub (Version control, Collaboration)"
