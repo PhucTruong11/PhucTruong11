@@ -4,8 +4,8 @@
 
 <br/>
 
-<a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Gmail-11161D?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Gmail"/></a>
-<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-11161D?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+<a href="mailto:truongtrongphuc584@gmail.com"><img src="https://img.shields.io/badge/Gmail-11161D?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Gmail"/></a>
+<a href="https://https://www.linkedin.com/in/truong-phuc-02867a337/in/your-linkedin"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-11161D?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
 <a href="https://github.com/PhucTruong11"><img src="https://img.shields.io/badge/GitHub-11161D?style=for-the-badge&logo=github&logoColor=F1F5F9" alt="GitHub"/></a>
 <a href="https://github.com/PhucTruong11/DE-Journey"><img src="https://img.shields.io/badge/DE--Journey-11161D?style=for-the-badge&logo=bookstack&logoColor=F59E0B" alt="DE-Journey"/></a>
 
