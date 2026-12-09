@@ -1,0 +1,32 @@
+name: Waka Readme
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *" # 00:00 UTC every day
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update weekly coding activity (optional WakaTime)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check WakaTime API key
+        id: check
+        env:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+        run: |
+          if [ -n "$WAKATIME_API_KEY" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "WAKATIME_API_KEY secret not set; skipping WakaTime update."
+          fi
+
+      - name: Update README with WakaTime stats
+        if: steps.check.outputs.enabled == 'true'
+        uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}

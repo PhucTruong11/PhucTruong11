@@ -1,0 +1,47 @@
+name: Build Profile Assets & Track Commits
+
+# Re-renders SVG cards, live repository star/fork counts, and recent commit log daily.
+on:
+  schedule:
+    - cron: "0 1 * * *" # 01:00 UTC every day
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render SVG assets & commit log
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_assets.py
+
+      - name: Commit updated assets
+        run: |
+          if [ -z "$(git status --porcelain -- assets README.md)" ]; then
+            echo "Profile assets already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git commit -m "chore: re-render profile assets & commit log"
+          git pull --rebase origin main
+          git push

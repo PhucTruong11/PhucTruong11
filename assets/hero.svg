@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="338" viewBox="0 0 900 338" fill="none" role="img" aria-label="Phuc Truong — Student | Aspiring Data Engineer">
+<title>Phuc Truong — Student | Aspiring Data Engineer</title>
+<style>
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{fill-opacity:0}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.5)}}
+.flow{stroke-dasharray:8 210;animation:flow 2.8s linear infinite}
+@keyframes flow{from{stroke-dashoffset:218}to{stroke-dashoffset:0}}
+.fade{opacity:0;animation:fade .7s ease-out forwards}
+@keyframes fade{to{opacity:1}}
+</style>
+
+<defs>
+  <pattern id="grid-hero" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1A232E" stroke-width="0.7" opacity="0.75"/>
+  </pattern>
+  <radialGradient id="g1-hero" cx="0.88" cy="0.08" r="0.58">
+    <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2-hero" cx="0.06" cy="0.96" r="0.55">
+    <stop offset="0" stop-color="#F59E0B" stop-opacity="0.09"/>
+    <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="clip-hero"><rect width="900" height="338" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip-hero)">
+  <rect width="900" height="338" fill="#0B0F14"/>
+  <rect width="900" height="338" fill="url(#grid-hero)"/>
+  <rect width="900" height="338" fill="url(#g1-hero)"/>
+  <rect width="900" height="338" fill="url(#g2-hero)"/>
+</g>
+<rect x="0.5" y="0.5" width="899" height="337" rx="15.5" stroke="#24303E"/>
+<g>
+  <circle cx="24" cy="22" r="5" fill="#FF5F57" opacity="0.9"/>
+  <circle cx="41" cy="22" r="5" fill="#FEBC2E" opacity="0.9"/>
+  <circle cx="58" cy="22" r="5" fill="#28C840" opacity="0.9"/>
+  <text x="450.0" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7B8A9C">phuctruong11@de-journey: ~/pipelines</text>
+  <text x="876" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#2DD4BF">main ●</text>
+  <line x1="0" y1="43" x2="900" y2="43" stroke="#24303E"/>
+</g>
+<defs>
+  <linearGradient id="name-grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.55" stop-color="#A7F3D0"/>
+    <stop offset="1" stop-color="#2DD4BF"/>
+  </linearGradient>
+</defs>
+<g class="fade">
+  <text x="46" y="88" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#2DD4BF">❯</tspan><tspan fill="#7B8A9C" dx="8">whoami --role=data-engineer</tspan></text>
+  <text x="44" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="54" letter-spacing="-1.4" fill="url(#name-grad)">Phuc Truong</text>
+  <text x="46" y="204" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="600" fill="#7B8A9C">$</text>
+  
+  <clipPath id="type-0"><rect x="66.1" y="185" width="0" height="27">
+    <animate attributeName="width" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.0888;0.2007;0.227;1" values="0.0;324.1;324.1;0.0;0.0"/>
+  </rect></clipPath>
+  <text clip-path="url(#type-0)" x="66.1" y="204" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="600" fill="#2DD4BF">Student | Aspiring Data Engineer</text>
+  <rect y="189" width="8.5" height="19" fill="#2DD4BF" class="blink" opacity="0">
+    <animate attributeName="x" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.0888;0.2007;0.227;1" values="68.1;392.2;392.2;68.1;68.1"/>
+    <animate attributeName="opacity" dur="15.2s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.227;1" values="1;0;0"/>
+  </rect>
+  <clipPath id="type-1"><rect x="66.1" y="185" width="0" height="27">
+    <animate attributeName="width" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.25;0.3388;0.4507;0.477;1" values="0.0;0.0;344.2;344.2;0.0;0.0"/>
+  </rect></clipPath>
+  <text clip-path="url(#type-1)" x="66.1" y="204" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="600" fill="#38BDF8">Python · SQL · PostgreSQL · Docker</text>
+  <rect y="189" width="8.5" height="19" fill="#38BDF8" class="blink" opacity="0">
+    <animate attributeName="x" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.25;0.3388;0.4507;0.477;1" values="68.1;68.1;412.3;412.3;68.1;68.1"/>
+    <animate attributeName="opacity" dur="15.2s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.477;1" values="0;1;0;0"/>
+  </rect>
+  <clipPath id="type-2"><rect x="66.1" y="185" width="0" height="27">
+    <animate attributeName="width" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.5;0.5888;0.7007;0.727;1" values="0.0;0.0;364.3;364.3;0.0;0.0"/>
+  </rect></clipPath>
+  <text clip-path="url(#type-2)" x="66.1" y="204" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="600" fill="#F59E0B">Building Data Pipelines from scratch</text>
+  <rect y="189" width="8.5" height="19" fill="#F59E0B" class="blink" opacity="0">
+    <animate attributeName="x" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.5;0.5888;0.7007;0.727;1" values="68.1;68.1;432.4;432.4;68.1;68.1"/>
+    <animate attributeName="opacity" dur="15.2s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.727;1" values="0;1;0;0"/>
+  </rect>
+  <clipPath id="type-3"><rect x="66.1" y="185" width="0" height="27">
+    <animate attributeName="width" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.75;0.8388;0.9507;0.977;1" values="0.0;0.0;193.2;193.2;0.0;0.0"/>
+  </rect></clipPath>
+  <text clip-path="url(#type-3)" x="66.1" y="204" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="16.5" font-weight="600" fill="#34D399">One query at a time</text>
+  <rect y="189" width="8.5" height="19" fill="#34D399" class="blink" opacity="0">
+    <animate attributeName="x" dur="15.2s" repeatCount="indefinite" keyTimes="0;0.75;0.8388;0.9507;0.977;1" values="68.1;68.1;261.3;261.3;68.1;68.1"/>
+    <animate attributeName="opacity" dur="15.2s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.75;0.977;1" values="0;1;0;0"/>
+  </rect>
+  <text x="46" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="13.8" fill="#94A3B8">Documenting everything I learn — building real ETL/ELT pipelines</text>
+  <text x="46" y="260" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="13.8" fill="#94A3B8">from business questions &amp; contracts to clean, tested data marts.</text>
+  <rect x="46" y="278" width="159" height="26" rx="13" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.5"/><circle cx="60" cy="291" r="3.5" fill="#2DD4BF" class="pulse"/><text x="70" y="295" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#2DD4BF">Learning &amp; Building</text><rect x="213" y="278" width="101" height="26" rx="13" fill="#161D26" stroke="#24303E"/><text x="223" y="295" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#38BDF8">SQL + Python</text><rect x="322" y="278" width="107" height="26" rx="13" fill="#161D26" stroke="#24303E"/><text x="332" y="295" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#F59E0B">Airflow + dbt</text><rect x="437" y="278" width="60" height="26" rx="13" fill="#161D26" stroke="#24303E"/><text x="447" y="295" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#34D399">Docker</text>
+</g>
+<line x1="510" y1="64" x2="510" y2="308" stroke="#24303E" stroke-dasharray="3 5"/>
+<g class="fade" style="animation-delay:.25s"><text x="534" y="82" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#FB923C">BRONZE</text><text x="654" y="82" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#94A3B8">SILVER</text><text x="774" y="82" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#F59E0B">GOLD</text><path id="pe0" d="M626,112 C640.0,112 640.0,140 654,140" stroke="#384657" stroke-width="1.4"/><path d="M626,112 C640.0,112 640.0,140 654,140" stroke="#2DD4BF" stroke-width="1.5" class="flow" style="animation-delay:0.00s" opacity="0.65"/><circle r="2.7" fill="#2DD4BF"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite"><mpath href="#pe0"/></animateMotion></circle><path id="pe1" d="M626,172 C640.0,172 640.0,140 654,140" stroke="#384657" stroke-width="1.4"/><path d="M626,172 C640.0,172 640.0,140 654,140" stroke="#2DD4BF" stroke-width="1.5" class="flow" style="animation-delay:0.40s" opacity="0.65"/><circle r="2.7" fill="#2DD4BF"><animateMotion dur="2.6s" begin="0.35s" repeatCount="indefinite"><mpath href="#pe1"/></animateMotion></circle><path id="pe2" d="M626,232 C640.0,232 640.0,204 654,204" stroke="#384657" stroke-width="1.4"/><path d="M626,232 C640.0,232 640.0,204 654,204" stroke="#38BDF8" stroke-width="1.5" class="flow" style="animation-delay:0.80s" opacity="0.65"/><circle r="2.7" fill="#38BDF8"><animateMotion dur="2.6s" begin="0.70s" repeatCount="indefinite"><mpath href="#pe2"/></animateMotion></circle><path id="pe3" d="M626,172 C640.0,172 640.0,204 654,204" stroke="#384657" stroke-width="1.4"/><path d="M626,172 C640.0,172 640.0,204 654,204" stroke="#38BDF8" stroke-width="1.5" class="flow" style="animation-delay:1.20s" opacity="0.65"/><circle r="2.7" fill="#38BDF8"><animateMotion dur="2.6s" begin="1.05s" repeatCount="indefinite"><mpath href="#pe3"/></animateMotion></circle><path id="pe4" d="M746,140 C760.0,140 760.0,172 774,172" stroke="#384657" stroke-width="1.4"/><path d="M746,140 C760.0,140 760.0,172 774,172" stroke="#F59E0B" stroke-width="1.5" class="flow" style="animation-delay:1.60s" opacity="0.65"/><circle r="2.7" fill="#F59E0B"><animateMotion dur="2.6s" begin="1.40s" repeatCount="indefinite"><mpath href="#pe4"/></animateMotion></circle><path id="pe5" d="M746,204 C760.0,204 760.0,172 774,172" stroke="#384657" stroke-width="1.4"/><path d="M746,204 C760.0,204 760.0,172 774,172" stroke="#F59E0B" stroke-width="1.5" class="flow" style="animation-delay:2.00s" opacity="0.65"/><circle r="2.7" fill="#F59E0B"><animateMotion dur="2.6s" begin="1.75s" repeatCount="indefinite"><mpath href="#pe5"/></animateMotion></circle><rect x="534" y="98" width="92" height="28" rx="8" fill="#161D26" stroke="#FB923C" stroke-opacity="0.55"/><circle cx="545" cy="112" r="3" fill="#FB923C"/><text x="554" y="116" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#F1F5F9">API / CSV</text><rect x="534" y="158" width="92" height="28" rx="8" fill="#161D26" stroke="#FB923C" stroke-opacity="0.55"/><circle cx="545" cy="172" r="3" fill="#FB923C"/><text x="554" y="176" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#F1F5F9">ClickHouse</text><rect x="534" y="218" width="92" height="28" rx="8" fill="#161D26" stroke="#FB923C" stroke-opacity="0.55"/><circle cx="545" cy="232" r="3" fill="#FB923C"/><text x="554" y="236" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#F1F5F9">Raw Store</text><rect x="654" y="126" width="92" height="28" rx="8" fill="#161D26" stroke="#94A3B8" stroke-opacity="0.55"/><circle cx="665" cy="140" r="3" fill="#94A3B8"/><text x="674" y="144" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#F1F5F9">Silver Clean</text><rect x="654" y="190" width="92" height="28" rx="8" fill="#161D26" stroke="#94A3B8" stroke-opacity="0.55"/><circle cx="665" cy="204" r="3" fill="#94A3B8"/><text x="674" y="208" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#F1F5F9">dbt Tests</text><rect x="774" y="158" width="96" height="28" rx="8" fill="#161D26" stroke="#F59E0B" stroke-opacity="0.55"/><circle cx="785" cy="172" r="3" fill="#F59E0B"/><text x="794" y="176" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#F1F5F9">Gold Marts</text><rect x="534" y="266" width="336" height="32" rx="8" fill="#11161D" stroke="#24303E"/><circle cx="550" cy="282" r="3.5" fill="#2DD4BF" class="pulse"/><text x="562" y="286" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">medallion</text><text x="634" y="286" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#2DD4BF">ELT</text><text x="662" y="286" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#7B8A9C">· documented in DE-Journey</text></g>
+
+</svg>

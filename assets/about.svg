@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="428" viewBox="0 0 900 428" fill="none" role="img" aria-label="About Phuc Truong — profile.yml">
+<title>About Phuc Truong — profile.yml</title>
+<style>
+.ln{opacity:0;animation:ln .45s ease-out forwards}
+@keyframes ln{from{opacity:0;transform:translateX(-5px)}to{opacity:1;transform:none}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+
+<defs>
+  <pattern id="grid-about" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1A232E" stroke-width="0.7" opacity="0.75"/>
+  </pattern>
+  <radialGradient id="g1-about" cx="0.88" cy="0.08" r="0.58">
+    <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2-about" cx="0.06" cy="0.96" r="0.55">
+    <stop offset="0" stop-color="#F59E0B" stop-opacity="0.09"/>
+    <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="clip-about"><rect width="900" height="428" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip-about)">
+  <rect width="900" height="428" fill="#0B0F14"/>
+  <rect width="900" height="428" fill="url(#grid-about)"/>
+  <rect width="900" height="428" fill="url(#g1-about)"/>
+  <rect width="900" height="428" fill="url(#g2-about)"/>
+</g>
+<rect x="0.5" y="0.5" width="899" height="427" rx="15.5" stroke="#24303E"/>
+<rect x="0.5" y="0.5" width="899" height="43" rx="15.5" fill="#11161D"/>
+<rect x="0.5" y="28" width="899" height="15" fill="#11161D"/>
+
+<g>
+  <circle cx="24" cy="22" r="5" fill="#FF5F57" opacity="0.9"/>
+  <circle cx="41" cy="22" r="5" fill="#FEBC2E" opacity="0.9"/>
+  <circle cx="58" cy="22" r="5" fill="#28C840" opacity="0.9"/>
+  <text x="450.0" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7B8A9C"></text>
+  <text x="876" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#2DD4BF">YAML · UTF-8</text>
+  <line x1="0" y1="43" x2="900" y2="43" stroke="#24303E"/>
+</g>
+<g font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">
+  <rect x="84" y="8" width="126" height="36" fill="#0B0F14"/>
+  <rect x="84" y="8" width="126" height="2" fill="#2DD4BF"/>
+  <text x="104" y="30" fill="#F1F5F9">profile.yml</text>
+  <text x="230" y="30" fill="#7B8A9C">DE-Journey/</text>
+  <text x="330" y="30" fill="#7B8A9C">README.md</text>
+</g>
+<rect x="0" y="44" width="58" height="358" fill="#11161D" opacity="0.5"/>
+<g class="ln" style="animation-delay:0.12s"><text x="46" y="74" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">1</text><text x="72.0" y="74" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#7B8A9C"># profile.yml — Phuc Truong · Learning &amp; Building Data Systems</tspan></text></g><g class="ln" style="animation-delay:0.17s"><text x="46" y="96" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">2</text><text x="72.0" y="96" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#2DD4BF">profile</tspan><tspan fill="#7B8A9C">:</tspan></text></g><g class="ln" style="animation-delay:0.22s"><text x="46" y="118" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">3</text><text x="87.4" y="118" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">name</tspan><tspan fill="#7B8A9C">: </tspan><tspan fill="#34D399">&quot;Phuc Truong&quot;</tspan></text></g><g class="ln" style="animation-delay:0.27s"><text x="46" y="140" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">4</text><text x="87.4" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">role</tspan><tspan fill="#7B8A9C">: </tspan><tspan fill="#34D399">&quot;Student | Aspiring Data Engineer&quot;</tspan></text></g><g class="ln" style="animation-delay:0.32s"><text x="46" y="162" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">5</text><text x="87.4" y="162" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">currently_learning</tspan><tspan fill="#7B8A9C">:</tspan></text></g><g class="ln" style="animation-delay:0.37s"><text x="46" y="184" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">6</text><text x="102.7" y="184" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#F59E0B">- </tspan><tspan fill="#CBD5E1">&quot;Python for Data Engineering (ETL &amp; ELT scripting, API integration)&quot;</tspan></text></g><g class="ln" style="animation-delay:0.42s"><text x="46" y="206" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">7</text><text x="102.7" y="206" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#F59E0B">- </tspan><tspan fill="#CBD5E1">&quot;SQL &amp; PostgreSQL (Query optimization, Architecture internals)&quot;</tspan></text></g><g class="ln" style="animation-delay:0.47s"><text x="46" y="228" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">8</text><text x="102.7" y="228" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#F59E0B">- </tspan><tspan fill="#CBD5E1">&quot;Docker (Containerization)&quot;</tspan></text></g><g class="ln" style="animation-delay:0.52s"><text x="46" y="250" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">9</text><text x="102.7" y="250" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#F59E0B">- </tspan><tspan fill="#CBD5E1">&quot;Git &amp; GitHub (Version control, Collaboration)&quot;</tspan></text></g><g class="ln" style="animation-delay:0.57s"><text x="46" y="272" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">10</text><text x="87.4" y="272" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">goals</tspan><tspan fill="#7B8A9C">:</tspan></text></g><g class="ln" style="animation-delay:0.62s"><text x="46" y="294" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">11</text><text x="102.7" y="294" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">short_term</tspan><tspan fill="#7B8A9C">: </tspan><tspan fill="#34D399">&quot;Master SQL + Python fundamentals for DE&quot;</tspan></text></g><g class="ln" style="animation-delay:0.67s"><text x="46" y="316" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">12</text><text x="102.7" y="316" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">long_term</tspan><tspan fill="#7B8A9C">: </tspan><tspan fill="#34D399">&quot;Build production-grade Data Pipelines (Airflow, dbt, Cloud)&quot;</tspan></text></g><g class="ln" style="animation-delay:0.72s"><text x="46" y="338" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">13</text><text x="87.4" y="338" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">currently_reading</tspan><tspan fill="#7B8A9C">: </tspan><tspan fill="#34D399">&quot;Fundamentals of Data Engineering — Joe Reis&quot;</tspan></text></g><g class="ln" style="animation-delay:0.77s"><text x="46" y="360" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" fill="#384657">14</text><text x="87.4" y="360" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="12.6" xml:space="preserve"><tspan fill="#38BDF8">fun_fact</tspan><tspan fill="#7B8A9C">: </tspan><tspan fill="#34D399">&quot;I document everything I learn — check out my DE-Journey repo!&quot;</tspan></text></g>
+<rect x="72" y="368" width="8" height="15" fill="#2DD4BF" class="blink"/>
+<g opacity="0.9"><rect x="808" y="62.0" width="44.6" height="2.4" rx="1" fill="#7B8A9C" opacity="0.45"/><rect x="808" y="66.5" width="5.8" height="2.4" rx="1" fill="#7B8A9C" opacity="0.45"/><rect x="811" y="71.0" width="13.7" height="2.4" rx="1" fill="#34D399" opacity="0.45"/><rect x="811" y="75.5" width="28.8" height="2.4" rx="1" fill="#34D399" opacity="0.45"/><rect x="811" y="80.0" width="13.7" height="2.4" rx="1" fill="#7B8A9C" opacity="0.45"/><rect x="814" y="84.5" width="50.4" height="2.4" rx="1" fill="#CBD5E1" opacity="0.45"/><rect x="814" y="89.0" width="46.8" height="2.4" rx="1" fill="#CBD5E1" opacity="0.45"/><rect x="814" y="93.5" width="20.9" height="2.4" rx="1" fill="#CBD5E1" opacity="0.45"/><rect x="814" y="98.0" width="35.3" height="2.4" rx="1" fill="#CBD5E1" opacity="0.45"/><rect x="811" y="102.5" width="4.3" height="2.4" rx="1" fill="#7B8A9C" opacity="0.45"/><rect x="814" y="107.0" width="38.2" height="2.4" rx="1" fill="#34D399" opacity="0.45"/><rect x="814" y="111.5" width="51.8" height="2.4" rx="1" fill="#34D399" opacity="0.45"/><rect x="811" y="116.0" width="46.1" height="2.4" rx="1" fill="#34D399" opacity="0.45"/><rect x="811" y="120.5" width="52.6" height="2.4" rx="1" fill="#34D399" opacity="0.45"/></g>
+<line x1="0" y1="402" x2="900" y2="402" stroke="#24303E"/>
+<g font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">
+  <text x="20" y="419" fill="#2DD4BF">✓ schema valid</text>
+  <text x="145" y="419" fill="#7B8A9C">⎇ main · PhucTruong11</text>
+  <text x="880" y="419" text-anchor="end" fill="#7B8A9C">Ln 14, Col 1 · Spaces: 2</text>
+</g>
+
+</svg>
