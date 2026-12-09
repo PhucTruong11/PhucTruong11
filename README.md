@@ -65,8 +65,8 @@
 </div>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=PhucTruong11&show_icons=true&include_all_commits=true&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" height="172" alt="GitHub Stats" />&nbsp;
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PhucTruong11&layout=compact&langs_count=6&card_width=360&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" height="172" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=PhucTruong11&show_icons=true&include_all_commits=true&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" width="455" alt="GitHub Stats" />&nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PhucTruong11&layout=compact&langs_count=8&card_width=360&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" width="360" alt="Top Languages" />
 </p>
 
 <div align="center">
