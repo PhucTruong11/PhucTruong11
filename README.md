@@ -61,7 +61,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/isometric-calendar.svg" width="100%" alt="3D Isometric Contribution Calendar" />
+  <img src="assets/isometric-calendar.svg?v=2" width="100%" alt="3D Isometric Contribution Calendar" />
 </div>
 
 <p align="center">
