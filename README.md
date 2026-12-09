@@ -61,15 +61,13 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PhucTruong11/PhucTruong11/output/github-isometric-calendar.svg" width="100%" alt="Contribution calendar (isometric)" />
+  <img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Isometric Contribution Calendar" />
 </div>
 
-<table align="center" border="0">
-  <tr>
-    <td width="50%" valign="top"><img src="https://github-readme-stats-fast.vercel.app/api?username=PhucTruong11&show_icons=true&include_all_commits=true&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" width="100%" alt="GitHub Stats" /></td>
-    <td width="50%" valign="top"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PhucTruong11&layout=compact&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" width="100%" alt="Top Languages" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=PhucTruong11&show_icons=true&include_all_commits=true&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PhucTruong11&layout=compact&hide_border=false&bg_color=0B0F14&border_color=24303E&title_color=2DD4BF&text_color=CBD5E1&icon_color=38BDF8&ring_color=2DD4BF&border_radius=14" width="49%" alt="Top Languages" />
+</p>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=PhucTruong11&background=0B0F14&border=24303E&stroke=24303E&ring=2DD4BF&fire=F59E0B&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=2DD4BF&sideLabels=CBD5E1&dates=7B8A9C&border_radius=14" width="520" alt="GitHub Streak" />
