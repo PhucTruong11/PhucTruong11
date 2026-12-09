@@ -15,8 +15,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: build-assets
-  cancel-in-progress: true
+  group: profile-main
+  cancel-in-progress: false
 
 jobs:
   build:
