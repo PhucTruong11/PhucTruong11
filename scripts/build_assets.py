@@ -13,6 +13,7 @@ import hashlib
 import json
 import math
 import os
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from html import escape
@@ -196,12 +197,12 @@ PIPELINE_STAGES = [
 ]
 
 FALLBACK_COMMITS = [
-    ("DE-Journey", "docs+ui: use classic Mermaid look and optimize local-app UI/UX", "today"),
+    ("DE-Journey", "docs(local-app): sync README and DESIGN with streamlined scope", "recent"),
     ("laplaptech_pipeline", "docs: use classic look for Mermaid diagrams", "recent"),
-    ("airflow-platform", "docs: use classic look for Mermaid diagrams", "recent"),
     ("E_commerce_pipeline", "docs: use classic look for Mermaid diagrams", "recent"),
+    ("VN_commerce_pipeline", "docs: use classic look for Mermaid diagrams", "recent"),
     ("crypto-quantamental-pipeline", "docs: use classic look for Mermaid diagrams", "recent"),
-    ("TikTok_orders_pipeline", "docs: use classic look for Mermaid diagrams", "recent"),
+    ("FPT_Stock_Forecasting", "docs: use classic look for Mermaid diagrams", "recent"),
 ]
 
 # ----------------------------------------------------------------------------
@@ -830,30 +831,84 @@ def build_stack() -> None:
 # 6. Automated Commit Tracker Card — Live GitHub Public Commits Bot
 # ----------------------------------------------------------------------------
 def fetch_recent_commits(limit: int = 7) -> list[tuple[str, str, str, str]]:
-    """Fetch recent public commits (sha, repo, message, date) via GitHub API."""
+    """Fetch recent public commits across default & recently pushed branches."""
     commits: list[tuple[str, str, str, str, str]] = []
     seen: set[str] = set()
+    public_repos: set[str] = set()
+    branch_targets: list[tuple[str, str | None]] = []
+    seen_targets: set[tuple[str, str | None]] = set()
+
+    def add_target(repo_name: str, ref: str | None) -> None:
+        key = (repo_name, ref)
+        if key not in seen_targets:
+            seen_targets.add(key)
+            branch_targets.append(key)
+
+    # 1. Inspect public PushEvents first so non-default branches (develop, feature/*) are captured.
+    try:
+        events = gh_get(f"https://api.github.com/users/{GITHUB_USER}/events/public?per_page=30")
+        for ev in events:
+            if ev.get("type") != "PushEvent" or not ev.get("public", True):
+                continue
+            full_name = (ev.get("repo") or {}).get("name", "")
+            if not full_name.startswith(f"{GITHUB_USER}/"):
+                continue
+            repo_name = full_name.split("/", 1)[1]
+            if not repo_name or repo_name == GITHUB_USER:
+                continue
+            payload = ev.get("payload") or {}
+            head = payload.get("head") or ""
+            ref = (payload.get("ref") or "").removeprefix("refs/heads/")
+            sha_or_branch = head or ref or None
+            public_repos.add(repo_name)
+            add_target(repo_name, sha_or_branch)
+            if len(branch_targets) >= 12:
+                break
+    except Exception as exc:
+        print(f"  ! could not fetch public events: {exc}")
+
+    # 2. Also include recently pushed public owner repos' default branches as baseline.
     try:
         repos = gh_get(f"https://api.github.com/users/{GITHUB_USER}/repos?sort=pushed&per_page=12&type=owner")
         for r in repos:
             name = r.get("name", "")
-            if not name or name == GITHUB_USER or r.get("fork"):
+            if not name or name == GITHUB_USER or r.get("fork") or r.get("private"):
                 continue
-            try:
-                items = gh_get(f"https://api.github.com/repos/{GITHUB_USER}/{name}/commits?per_page=3")
-            except Exception:
-                continue
-            for item in items:
-                sha = (item.get("sha") or "")[:7]
-                commit = item.get("commit") or {}
-                msg = (commit.get("message") or "").splitlines()[0].strip()
-                iso = (commit.get("author") or {}).get("date") or (commit.get("committer") or {}).get("date") or ""
-                if not sha or not msg or sha in seen or msg.startswith("chore: re-render profile") or msg.startswith("Merge "):
-                    continue
-                seen.add(sha)
-                commits.append((iso, sha, name, msg, iso[:10]))
+            public_repos.add(name)
+            add_target(name, None)
     except Exception as exc:
-        print(f"  ! could not fetch recent commits: {exc}")
+        print(f"  ! could not fetch recent repos: {exc}")
+
+    # 3. Fetch commits for each public (repo, branch/head) target.
+    for repo_name, sha_or_branch in branch_targets:
+        if repo_name not in public_repos:
+            continue
+        url = f"https://api.github.com/repos/{GITHUB_USER}/{repo_name}/commits?per_page=3"
+        if sha_or_branch:
+            url += f"&sha={urllib.parse.quote(sha_or_branch, safe='')}"
+        try:
+            items = gh_get(url)
+        except Exception:
+            continue
+        for item in items:
+            sha = (item.get("sha") or "")[:7]
+            commit = item.get("commit") or {}
+            author_name = (commit.get("author") or {}).get("name") or ""
+            msg = (commit.get("message") or "").splitlines()[0].strip()
+            iso = (commit.get("author") or {}).get("date") or (commit.get("committer") or {}).get("date") or ""
+            if (
+                not sha
+                or not msg
+                or sha in seen
+                or author_name == "github-actions[bot]"
+                or msg.startswith("chore: re-render profile")
+                or msg.startswith("chore: update 3D isometric")
+                or msg.startswith("Merge ")
+            ):
+                continue
+            seen.add(sha)
+            commits.append((iso, sha, repo_name, msg, iso[:10]))
+
     commits.sort(key=lambda row: row[0], reverse=True)
     if commits:
         return [(sha, repo, msg, dt) for _, sha, repo, msg, dt in commits[:limit]]
@@ -901,16 +956,18 @@ def build_commit_log() -> None:
 .pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 """
+    sync_label = f"auto-synced · {now_utc}"
+    dot_x = W - 22 - text_w(sync_label, 11.5, mono=True) - 18
     body = card_bg(W, H, "commits")
     body += f"""
 <g font-family="{MONO}" font-size="11.5">
   <text x="22" y="33"><tspan fill="{TEAL}">❯</tspan><tspan fill="{TEXT_2}" dx="8">git log --all --author="{GITHUB_USER}" --oneline -n {len(commits)}</tspan></text>
-  <circle cx="{W - 196}" cy="29" r="3.5" fill="{EMERALD}" class="pulse"/>
-  <text x="{W - 22}" y="33" text-anchor="end" fill="{MUTED}">auto-synced · {now_utc}</text>
+  <circle cx="{dot_x:.1f}" cy="29" r="3.5" fill="{EMERALD}" class="pulse"/>
+  <text x="{W - 22}" y="33" text-anchor="end" fill="{MUTED}">{escape(sync_label)}</text>
 </g>
 {''.join(parts)}
 <line x1="0" y1="{H - 22}" x2="{W}" y2="{H - 22}" stroke="{BORDER}"/>
-<text x="22" y="{H - 7}" font-family="{MONO}" font-size="10" fill="{MUTED}">Refreshed daily by GitHub Actions bot · tracks recent public commits across repositories</text>
+<text x="22" y="{H - 7}" font-family="{MONO}" font-size="10" fill="{MUTED}">Refreshed every 4h by GitHub Actions bot · tracks recent public commits across branches</text>
 """
     write("commit_log.svg", svg(W, H, body, "Recent commits tracked automatically by GitHub Actions", style))
 

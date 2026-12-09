@@ -1,9 +1,9 @@
 name: Build Profile Assets & Track Commits
 
-# Re-renders SVG cards, live repository star/fork counts, and recent commit log daily.
+# Re-renders SVG cards, live repository star/fork counts, and recent commit log every 4 hours.
 on:
   schedule:
-    - cron: "0 1 * * *" # 01:00 UTC every day
+    - cron: "0 */4 * * *" # every 4 hours (UTC)
   push:
     branches: [main]
     paths:
