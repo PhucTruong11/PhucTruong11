@@ -2,7 +2,7 @@ name: Generate Isometric Calendar
 
 on:
   schedule:
-    - cron: "0 0 * * *" # 00:00 UTC every day
+    - cron: "17 */6 * * *" # every 6 hours at :17 UTC (avoids :00 queue delay)
   push:
     branches: [main]
     paths:
@@ -25,7 +25,9 @@ jobs:
       - name: Generate 3D Isometric Contribution Calendar
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add a classic PAT (read:user + repo) as repo secret PROFILE_TOKEN
+          # so private contributions match the GitHub profile calendar 1:1.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
       - name: Save night-green SVG to assets and commit
